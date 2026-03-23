@@ -23,6 +23,8 @@ All notable changes to this project are documented in this file.
   - `docs/BACKLOG.md` and `docs/ROADMAP.md` now track initial indexation governance and the pending post-processing review task.
   - `llms.txt` now includes the new indexation runbook in key docs.
 - `sitemap.xml` now refreshes `lastmod` for the dossier routes after the indexation-governance update.
+- External link CI stability hardened for anti-bot social profiles:
+  - `scripts/external-link-ignore.json` now allows the `ibaifernandezec` Facebook/Instagram profile URLs that can return transient `429` responses in CI.
 
 ## [2026-03-12]
 
