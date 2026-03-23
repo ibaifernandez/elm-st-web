@@ -157,6 +157,23 @@ test.describe("Dossier source docs modal", () => {
     await page.keyboard.press("Escape");
     await expect(modal).toBeHidden();
   });
+
+  test("opens INDEXATION-RUNBOOK.md inside modal on Spanish dossier", async ({ page }) => {
+    await page.goto("/dossier-tecnico.html", { waitUntil: "domcontentloaded" });
+
+    await page.click('.doc-modal-link[data-doc-path="/docs/INDEXATION-RUNBOOK.md"]');
+
+    const modal = page.locator("#doc-modal");
+    const modalTitle = page.locator("#doc-modal-title");
+    const modalContent = page.locator("#doc-modal-content");
+
+    await expect(modal).toBeVisible();
+    await expect(modalTitle).toHaveText("INDEXATION-RUNBOOK.md");
+    await expect(modalContent).toContainText("Google Search Console");
+
+    await page.keyboard.press("Escape");
+    await expect(modal).toBeHidden();
+  });
 });
 
 test.describe("Dossier structure order", () => {
