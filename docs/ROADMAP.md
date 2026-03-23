@@ -1,6 +1,6 @@
 # ROADMAP - elm-st-web
 
-## Estado a 12 marzo 2026
+## Estado a 23 marzo 2026
 - Estrategia: `visual/copy freeze` activo.
 - Estado global: migracion a Netlify muy avanzada, hardening tecnico estabilizado.
 - Quality gate: `quality:ci` con hardening anti-flake (Lighthouse `numberOfRuns=3` + budgets por ruta).
@@ -8,6 +8,7 @@
 - Selector de idioma: migrado a patron flotante (`pelotita` inferior izquierda) con fallback en navegacion legacy.
 - Formulario: Turnstile invisible activo y envio operativo via `/.netlify/functions/submit-contact` + Resend.
 - Dossier tecnico: publicado en ES/EN, trazado en sitemap y reforzado con visor modal de documentacion fuente.
+- Indexacion externa: propiedades activas en Google Search Console y Bing Webmaster Tools; sitemap productivo enviado el 23 marzo 2026.
 - Gobernanza de ramas: `main` definida como rama productiva protegida; cambios futuros via ramas cortas + PR.
 - Avance por fases de excelencia:
   - Fase 1 ("robusto por dentro"): `100%` (captcha, observabilidad, uptime, envio transaccional y quality gate semanal).
@@ -76,6 +77,7 @@ Periodo: 31 marzo 2026 - 4 abril 2026
   - Mantener look&feel actual, sin romper freeze de homepage principal.
   - Añadir metadata y trazabilidad de cambios.
   - Documentacion operativa consolidada en `docs/` para reducir ruido del repo y centralizar QA/reportes.
+  - Runbook de indexacion publicado y narrativa de Search Console/Bing incorporada al dossier.
 - Necesito de ti:
   - Aprobar tono de marca ES/EN.
 - Entregable:
@@ -131,6 +133,7 @@ Periodo: 24 marzo 2026 - 20 abril 2026
 - Añadir `hreflang` y sitemap bilingue. (completado)
 - Ejecutar QA completo en ES y EN (links, a11y, visual, lighthouse). (completado)
 - Dossier tecnico ES/EN publicado y medido por quality gate.
+- Gobernanza inicial de indexacion documentada (`Search Console` + `Bing Webmaster Tools` + sitemap enviado).
 
 Exit criteria:
 - Paridad funcional y SEO entre ES y EN.

@@ -14,6 +14,7 @@ Web corporativa de Elm St. (productora audiovisual), ya estabilizada en Netlify 
 - Decisión de negocio: no mantener `elmst.net` a largo plazo.
 - Modo actual: freeze de diseño/copy, mejoras solo técnicas.
 - Git flow activo: `main` protegida + ramas cortas `codex/*` con PR y merge manual.
+- Indexación externa: Google Search Console y Bing Webmaster Tools activos; sitemap productivo enviado el `2026-03-23`.
 
 ## Documentación base
 - [PRD](./docs/PRD.md)
@@ -25,6 +26,7 @@ Web corporativa de Elm St. (productora audiovisual), ya estabilizada en Netlify 
 - [Estrategia i18n](./docs/I18N-STRATEGY.md)
 - [Changelog](./docs/CHANGELOG.md)
 - [Runbook de alertas](./docs/ALERTING.md)
+- [Runbook de indexación](./docs/INDEXATION-RUNBOOK.md)
 - [QA Desktop CSV](./docs/qa/qa-desktop.csv)
 - [QA Mobile CSV](./docs/qa/qa-mobile.csv)
 

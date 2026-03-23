@@ -7,6 +7,25 @@ All notable changes to this project are documented in this file.
 ### Planned
 - Bilingual implementation ES/EN for public routes (pending approved EN copy).
 
+## [2026-03-23]
+
+### Added
+- Indexation operations runbook:
+  - `docs/INDEXATION-RUNBOOK.md` now documents Google Search Console / Bing Webmaster Tools governance, sitemap submission state, review triggers, and critical URL inspection checklist.
+
+### Changed
+- Public technical dossier ES/EN now reflects external indexation governance:
+  - `dossier-tecnico.html` and `en/technical-dossier.html` now state that Google Search Console and Bing Webmaster Tools are active operational tools.
+  - Both dossier pages now mention the production sitemap submission date (`2026-03-23`) and link the new indexation runbook in source docs.
+  - Dossier technical update stamp refreshed to March 23, 2026.
+- SEO/project docs synchronized with the new operating state:
+  - `README.md` now references the indexation runbook and notes external indexation tooling as active.
+  - `docs/BACKLOG.md` and `docs/ROADMAP.md` now track initial indexation governance and the pending post-processing review task.
+  - `llms.txt` now includes the new indexation runbook in key docs.
+- `sitemap.xml` now refreshes `lastmod` for the dossier routes after the indexation-governance update.
+- External link CI stability hardened for anti-bot social profiles:
+  - `scripts/external-link-ignore.json` now allows the `ibaifernandezec` Facebook/Instagram profile URLs that can return transient `429` responses in CI.
+
 ## [2026-03-12]
 
 ### Fixed

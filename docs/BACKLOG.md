@@ -28,6 +28,8 @@
 | SEO-005 | P1 | TODO | Corregir títulos/descripciones duplicadas o débiles | Metadata única por URL indexable |
 | SEO-006 | P1 | DONE | Añadir `hreflang` ES/EN cuando esté publicado el bilingüe | Cobertura internacional sin canibalización |
 | SEO-007 | P0 | DONE | Decisión de negocio sobre expiración de `elmst.net` | Riesgo SEO aceptado: dominio no se renueva y proyecto queda como pieza de portfolio |
+| SEO-008 | P1 | DONE | Activar gobernanza inicial de indexación en Google Search Console y Bing Webmaster Tools | Propiedades activas y sitemap productivo enviado a ambas plataformas |
+| SEO-009 | P1 | DOING | Revisar cobertura inicial post-alta de herramientas webmaster | Sitemaps sin errores y URLs críticas inspeccionadas tras el primer procesamiento |
 
 ## Accesibilidad
 | ID | Prioridad | Estado | Tarea | Criterio de aceptación |
@@ -99,3 +101,4 @@
 | DOC-006 | P1 | DONE | Generar reporte técnico versionado por release | Archivo de release con métricas de calidad, SEO, seguridad y pruebas |
 | DOC-007 | P1 | DONE | Publicar dossier técnico web ES/EN | `dossier-tecnico.html` y `en/technical-dossier.html` disponibles en sitemap |
 | DOC-008 | P1 | DONE | Consolidar documentación y QA bajo `docs/` | Markdown operativos, QA CSV y reportes versionados centralizados con rutas actualizadas |
+| DOC-009 | P1 | DONE | Publicar runbook de indexación y reflejarlo en el dossier técnico | Runbook versionado en `docs/` y narrativa pública actualizada en ES/EN |
