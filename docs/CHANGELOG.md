@@ -19,6 +19,10 @@ All notable changes to this project are documented in this file.
   - Both dossier pages now show March 27, 2026 as the latest technical update date.
   - `sitemap.xml` now refreshes `lastmod` for dossier routes after the semantic SEO update.
 - E2E coverage now asserts a single `h1` on dossier ES/EN routes to prevent heading-regression drift.
+- GitHub Actions runtime deprecation hardening:
+  - `.github/workflows/quality-gate.yml` now uses `actions/checkout@v5`, `actions/setup-node@v5`, and `actions/upload-artifact@v6` to align the workflow with Node 24-ready action releases.
+- Indexation follow-up notes refreshed:
+  - `docs/INDEXATION-RUNBOOK.md` now records the 27 March 2026 Search Console/Bing status snapshot and sets the next review window between 3 April 2026 and 7 April 2026.
 
 ## [2026-03-23]
 
