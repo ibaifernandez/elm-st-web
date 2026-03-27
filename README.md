@@ -8,11 +8,9 @@
 Web corporativa de Elm St. (productora audiovisual), ya estabilizada en Netlify y mantenida con foco en calidad técnica.
 
 ## Estado del proyecto
-- Estado: estabilizado en Netlify; mantenimiento posterior solo por iteraciones puntuales.
+- Estado: estabilizado en Netlify; mantenimiento por iteraciones técnicas puntuales.
 - Hosting activo: Netlify.
-- Dominio objetivo de operación: `elmst.ibaifernandez.com`.
-- Decisión de negocio: no mantener `elmst.net` a largo plazo.
-- Modo actual: freeze de diseño/copy, mejoras solo técnicas.
+- Dominio de operación: `elmst.ibaifernandez.com`.
 - Git flow activo: `main` protegida + ramas cortas `codex/*` con PR y merge manual.
 - Indexación externa: Google Search Console y Bing Webmaster Tools activos; sitemap productivo enviado el `2026-03-23`.
 
@@ -42,7 +40,7 @@ Web corporativa de Elm St. (productora audiovisual), ya estabilizada en Netlify 
 - Selector de idioma: boton flotante inferior izquierdo (ES/EN), con fallback en navegacion legacy.
 - Documentación operativa: `docs/`
 
-## Infra de migración ya preparada
+## Infraestructura técnica
 - `netlify.toml`
 - `_redirects`
 - `_headers`
@@ -50,16 +48,6 @@ Web corporativa de Elm St. (productora audiovisual), ya estabilizada en Netlify 
 - `404.html` (fallback de Netlify)
 - `netlify/functions/runtime-config.js`, `netlify/functions/verify-turnstile.js` y `netlify/functions/submit-contact.js` (runtime config + captcha + submit serverless)
 - `performance-budgets.json` + scripts de budgets/reporte técnico por release
-
-## Hallazgos clave de auditoría inicial
-- Dependencias frontend antiguas (jQuery 1.x, Bootstrap 3.x).
-- Dominio antiguo referenciado en sitemap/robots y otros archivos.
-- Recursos `http://` que pueden provocar mixed content.
-- Accesibilidad mejorable (muchas imágenes sin `alt` útil).
-- Endpoint PHP incompatible con Netlify tal como está.
-
-## Objetivo inmediato
-Completar una migración segura a Netlify sin regresiones funcionales, dejando una base sólida para iterar SEO, accesibilidad, rendimiento y seguridad.
 
 ## Estado de quality gate
 - `quality:ci`: en verde.
