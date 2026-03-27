@@ -489,7 +489,7 @@ header nav .ownmenu li.menu-cta a:focus-visible {
 	transform: none;
 	text-align: center;
 }
-.dossier-hero h2 {
+.dossier-hero h1 {
 	color: #ffffff !important;
 	font-weight: 900;
 	letter-spacing: 2px;

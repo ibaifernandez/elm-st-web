@@ -7,6 +7,19 @@ All notable changes to this project are documented in this file.
 ### Planned
 - Bilingual implementation ES/EN for public routes (pending approved EN copy).
 
+## [2026-03-27]
+
+### Fixed
+- Dossier heading hierarchy for Bing SEO validation:
+  - `dossier-tecnico.html` and `en/technical-dossier.html` now use a page-level `h1` in the hero instead of `h2`.
+  - `css/style.css` now styles the dossier hero title through `.dossier-hero h1` to preserve the published look and feel.
+
+### Changed
+- Dossier freshness signals aligned with the heading fix:
+  - Both dossier pages now show March 27, 2026 as the latest technical update date.
+  - `sitemap.xml` now refreshes `lastmod` for dossier routes after the semantic SEO update.
+- E2E coverage now asserts a single `h1` on dossier ES/EN routes to prevent heading-regression drift.
+
 ## [2026-03-23]
 
 ### Added
