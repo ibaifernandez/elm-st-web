@@ -4,14 +4,19 @@
 Operar la indexación del dominio productivo `elmst.ibaifernandez.com` de forma explícita, trazable y sostenible, usando Google Search Console y Bing Webmaster Tools como capa de validación externa del SEO técnico ya implementado en el sitio.
 
 ## 2) Estado actual
-Fecha de referencia: 23 marzo 2026.
+Fecha de referencia: 27 marzo 2026.
 
 - Propiedad activa en Google Search Console para `https://elmst.ibaifernandez.com/`.
 - Propiedad activa en Bing Webmaster Tools para `https://elmst.ibaifernandez.com/`.
 - Sitemap productivo enviado a ambas plataformas:
   - `https://elmst.ibaifernandez.com/sitemap.xml`
 - Fecha de envío del sitemap en Google y Bing: 23 marzo 2026.
-- Tras el alta o reenvío inicial, los paneles pueden tardar entre 24 y 48 horas en poblar métricas, cobertura e inspección.
+- Estado observado el 27 marzo 2026:
+  - Google Search Console acepta el sitemap, muestra 11 URLs descubiertas y todavía 0 páginas indexadas.
+  - Bing Webmaster Tools acepta el sitemap, muestra 11 URLs descubiertas y ya devuelve al menos una URL indexada (`/en/technical-dossier.html`).
+  - Bing sigue mostrando URLs clave en estado `Discovered but not crawled`, por lo que todavía estamos en una fase temprana de rastreo.
+- Próxima ventana recomendada de revisión manual:
+  - Entre el 3 y el 7 de abril de 2026, salvo que aparezca antes una alerta o una exclusión anómala.
 
 ## 3) Qué vigilamos
 - Aceptación del sitemap sin errores.
@@ -25,6 +30,7 @@ Fecha de referencia: 23 marzo 2026.
 - Después de cambios en `robots.txt`, `sitemap.xml`, canonical, `hreflang` o redirects.
 - Después de cambios de dominio, routing o despliegues con impacto SEO.
 - Como revisión manual periódica dentro de la rutina de mantenimiento.
+- En esta iteración concreta, volver a revisar Google Search Console y Bing Webmaster Tools entre el 3 y el 7 de abril de 2026.
 
 ## 5) URLs críticas para inspección manual
 - `https://elmst.ibaifernandez.com/`
