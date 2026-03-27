@@ -177,6 +177,19 @@ test.describe("Dossier source docs modal", () => {
 });
 
 test.describe("Dossier structure order", () => {
+  test("uses a single page-level h1 on dossier routes", async ({ page }) => {
+    const dossierHeadingRoutes = [
+      { route: "/dossier-tecnico.html", expectedText: "Dossier técnico" },
+      { route: "/en/technical-dossier.html", expectedText: "Technical dossier" }
+    ];
+
+    for (const dossierRoute of dossierHeadingRoutes) {
+      await page.goto(dossierRoute.route, { waitUntil: "domcontentloaded" });
+      await expect(page.locator("main h1, section.dossier-hero h1").first()).toHaveText(dossierRoute.expectedText);
+      await expect(page.locator("h1")).toHaveCount(1);
+    }
+  });
+
   test("places objective callout before section title in Spanish dossier", async ({ page }) => {
     await page.goto("/dossier-tecnico.html", { waitUntil: "domcontentloaded" });
     const order = await page.evaluate(() => {
