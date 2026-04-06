@@ -1,19 +1,19 @@
 # ROADMAP - elm-st-web
 
-## Estado a 23 marzo 2026
+## Estado a 6 abril 2026
 - Estrategia: `visual/copy freeze` activo.
-- Estado global: migracion a Netlify muy avanzada, hardening tecnico estabilizado.
-- Quality gate: `quality:ci` con hardening anti-flake (Lighthouse `numberOfRuns=3` + budgets por ruta).
-- Bilingue ES/EN: rutas EN publicadas en modo operativo; QA de tono en curso.
+- Estado global: proyecto cerrado para migracion/hardening/portfolio; evolucion futura queda como mantenimiento no bloqueante.
+- Quality gate: `quality:ci` con hardening anti-flake (Lighthouse `numberOfRuns=3` + budgets por ruta); ejecucion programada del 6 abril 2026 en verde.
+- Bilingue ES/EN: rutas EN publicadas en modo operativo y cubiertas por quality gate.
 - Selector de idioma: migrado a patron flotante (`pelotita` inferior izquierda) con fallback en navegacion legacy.
 - Formulario: Turnstile invisible activo y envio operativo via `/.netlify/functions/submit-contact` + Resend.
 - Dossier tecnico: publicado en ES/EN, trazado en sitemap y reforzado con visor modal de documentacion fuente.
-- Indexacion externa: propiedades activas en Google Search Console y Bing Webmaster Tools; sitemap productivo enviado el 23 marzo 2026.
+- Indexacion externa: cerrada como `verde tecnico / ambar externo aceptado`; Google acepta sitemap y conoce 11 URLs, Bing acepta sitemap e indexa la home, sin bloqueo tecnico accionable.
 - Gobernanza de ramas: `main` definida como rama productiva protegida; cambios futuros via ramas cortas + PR.
 - Avance por fases de excelencia:
   - Fase 1 ("robusto por dentro"): `100%` (captcha, observabilidad, uptime, envio transaccional y quality gate semanal).
   - Fase 2 ("pruebas de ingenieria visibles"): `100%` (budgets por ruta + reporte tecnico versionado + CI semanal).
-  - Fase 3 ("portfolio vibe coder"): `95%` (dossier publicado/mejorado; pendiente QA manual final desktop/mobile y curado de tono).
+  - Fase 3 ("portfolio vibe coder"): `100%` (dossier ES/EN publicado, QA automatizada en verde e indexacion externa cerrada por decision operativa).
 
 ## Horizonte
 Plan de 10 semanas (marzo a mayo de 2026), con entregas incrementales.
@@ -70,7 +70,7 @@ Periodo: 24 marzo 2026 - 28 marzo 2026
 
 ### Bloque 5 - Dossier tecnico "vibe coder"
 Periodo: 31 marzo 2026 - 4 abril 2026
-- Estado: `PARCIAL` (publicado y reforzado visualmente; pendiente cierre de QA manual y tono final).
+- Estado: `CERRADO` por decision operativa del 6 abril 2026.
 - Implementacion (Codex):
   - Pagina tecnica publicada: `dossier-tecnico.html` y `en/technical-dossier.html`.
   - Mejoras de UX: CTA de menu en dos lineas, objetivo al inicio, grid estable y modal para documentacion fuente.
@@ -78,8 +78,9 @@ Periodo: 31 marzo 2026 - 4 abril 2026
   - Añadir metadata y trazabilidad de cambios.
   - Documentacion operativa consolidada en `docs/` para reducir ruido del repo y centralizar QA/reportes.
   - Runbook de indexacion publicado y narrativa de Search Console/Bing incorporada al dossier.
+  - Cierre de indexacion: Google/Bing aceptan sitemap sin errores; Bing indexa la home; Google queda en latencia externa aceptada.
 - Necesito de ti:
-  - Aprobar tono de marca ES/EN.
+  - Ningun bloqueo tecnico abierto; tono/copy queda congelado salvo futura decision de negocio.
 - Entregable:
   - Activo de portfolio tecnico listo para entrevistas y propuestas.
 
@@ -126,19 +127,20 @@ Exit criteria:
 - `quality:ci` en verde. (cumplido en esta iteracion)
 - Lighthouse por ruta critica: Performance >= 90, Accessibility >= 95, SEO >= 95, Best Practices >= 95.
 
-## Fase 3 - Bilingue ES/EN y dossier tecnico (en curso)
-Periodo: 24 marzo 2026 - 20 abril 2026
+## Fase 3 - Bilingue ES/EN y dossier tecnico (completada)
+Periodo: 24 marzo 2026 - 6 abril 2026
 - Implementar arquitectura i18n para sitio estatico (`/` y `/en/`). (completado)
 - Publicar rutas EN equivalentes para todas las paginas publicas. (completado)
 - Añadir `hreflang` y sitemap bilingue. (completado)
 - Ejecutar QA completo en ES y EN (links, a11y, visual, lighthouse). (completado)
-- Dossier tecnico ES/EN publicado y medido por quality gate.
-- Gobernanza inicial de indexacion documentada (`Search Console` + `Bing Webmaster Tools` + sitemap enviado).
+- Dossier tecnico ES/EN publicado y medido por quality gate. (completado)
+- Gobernanza inicial de indexacion documentada (`Search Console` + `Bing Webmaster Tools` + sitemap enviado). (completado)
+- Revision post-alta de indexacion cerrada el 6 abril 2026 como latencia externa aceptada en Google y confirmacion positiva en Bing.
 
 Exit criteria:
 - Paridad funcional y SEO entre ES y EN.
 - Sin regresiones visuales respecto al freeze.
-- Curado final de tono de marca y decision de visibilidad del dossier.
+- Dossier visible y operable como activo de portfolio tecnico.
 
 ## Fase 4 - Lanzamiento y estabilizacion
 Periodo: 21 abril 2026 - 4 mayo 2026
