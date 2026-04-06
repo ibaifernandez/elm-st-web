@@ -4,8 +4,21 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
-### Planned
-- Bilingual implementation ES/EN for public routes (pending approved EN copy).
+### Notes
+- No release-blocking work pending after the 6 April 2026 project closure; future changes are maintenance/evolution.
+
+## [2026-04-06]
+
+### Changed
+- Project closure state documented:
+  - `docs/BACKLOG.md` now marks `SEO-009` as `DONE` and records the closure as `verde tecnico / ambar externo aceptado`.
+  - `docs/ROADMAP.md` now reflects the project as closed for migration/hardening/portfolio scope.
+  - `docs/INDEXATION-RUNBOOK.md` now records the 6 April 2026 Search Console/Bing status snapshot.
+
+### Notes
+- Google Search Console accepts the sitemap as correct and reports 11 discovered URLs, still pending indexation as `Descubierta: actualmente sin indexar`.
+- Bing Webmaster Tools accepts the sitemap, reports 11 discovered URLs, and confirms the home URL as indexed successfully with no SEO/GEO issues.
+- No technical blocker was found in production (`robots`, sitemap, canonical, `hreflang`, availability), so the remaining Google delay is treated as external indexation latency.
 
 ## [2026-03-27]
 

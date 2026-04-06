@@ -4,19 +4,20 @@
 Operar la indexación del dominio productivo `elmst.ibaifernandez.com` de forma explícita, trazable y sostenible, usando Google Search Console y Bing Webmaster Tools como capa de validación externa del SEO técnico ya implementado en el sitio.
 
 ## 2) Estado actual
-Fecha de referencia: 27 marzo 2026.
+Fecha de referencia: 6 abril 2026.
 
 - Propiedad activa en Google Search Console para `https://elmst.ibaifernandez.com/`.
 - Propiedad activa en Bing Webmaster Tools para `https://elmst.ibaifernandez.com/`.
 - Sitemap productivo enviado a ambas plataformas:
   - `https://elmst.ibaifernandez.com/sitemap.xml`
 - Fecha de envío del sitemap en Google y Bing: 23 marzo 2026.
-- Estado observado el 27 marzo 2026:
-  - Google Search Console acepta el sitemap, muestra 11 URLs descubiertas y todavía 0 páginas indexadas.
-  - Bing Webmaster Tools acepta el sitemap, muestra 11 URLs descubiertas y ya devuelve al menos una URL indexada (`/en/technical-dossier.html`).
-  - Bing sigue mostrando URLs clave en estado `Discovered but not crawled`, por lo que todavía estamos en una fase temprana de rastreo.
-- Próxima ventana recomendada de revisión manual:
-  - Entre el 3 y el 7 de abril de 2026, salvo que aparezca antes una alerta o una exclusión anómala.
+- Estado observado el 6 abril 2026:
+  - Google Search Console acepta el sitemap como `Correcto`, con ultima lectura el 28 marzo 2026 y 11 paginas descubiertas.
+  - Google Search Console mantiene 0 paginas indexadas y 11 URLs en `Descubierta: actualmente sin indexar`; no muestra errores de sitemap, `robots`, `noindex`, canonical o 404 que requieran cambios de codigo.
+  - Bing Webmaster Tools acepta el sitemap como `Success`, con ultimo rastreo el 4 abril 2026 y 11 URLs descubiertas.
+  - Bing URL Inspection confirma la home (`https://elmst.ibaifernandez.com/`) como `Indexed successfully`, sin incidencias SEO/GEO.
+- Decision de cierre:
+  - `SEO-009` queda cerrado como `verde tecnico / ambar externo aceptado`: el sitio es rastreable, Bing ya indexa la home y Google queda pendiente por latencia/criterio externo del buscador.
 
 ## 3) Qué vigilamos
 - Aceptación del sitemap sin errores.
@@ -30,7 +31,7 @@ Fecha de referencia: 27 marzo 2026.
 - Después de cambios en `robots.txt`, `sitemap.xml`, canonical, `hreflang` o redirects.
 - Después de cambios de dominio, routing o despliegues con impacto SEO.
 - Como revisión manual periódica dentro de la rutina de mantenimiento.
-- En esta iteración concreta, volver a revisar Google Search Console y Bing Webmaster Tools entre el 3 y el 7 de abril de 2026.
+- Tras el cierre del 6 abril 2026, volver a revisar solo como rutina de mantenimiento o si aparece una alerta/exclusion nueva en Google Search Console o Bing Webmaster Tools.
 
 ## 5) URLs críticas para inspección manual
 - `https://elmst.ibaifernandez.com/`
@@ -47,6 +48,7 @@ Fecha de referencia: 27 marzo 2026.
 4. Inspeccionar manualmente las URLs críticas cuando haya cambios de SEO, routing o contenido técnico visible.
 5. Revisar exclusiones o anomalías en los informes de páginas/indexación antes de tocar código.
 6. Si aparece una incidencia real, registrar la acción en `docs/BACKLOG.md`, `docs/ROADMAP.md` y `docs/CHANGELOG.md` según corresponda.
+7. No abrir trabajo tecnico por estados genericos de latencia externa (`Descubierta: actualmente sin indexar`, `Discovered but not crawled`) salvo que se acompanen de bloqueo real (`robots`, `noindex`, canonical incorrecta, 404, sitemap error).
 
 ## 7) Criterio público para el dossier técnico
 - Sí comunicar:

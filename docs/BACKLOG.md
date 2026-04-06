@@ -4,6 +4,11 @@
 - Prioridad: P0 (crítico), P1 (alto), P2 (medio), P3 (bajo)
 - Estado: TODO, DOING, DONE, BLOCKED
 
+## Estado de cierre operativo
+- Fecha de cierre: 6 abril 2026.
+- Cierre: proyecto cerrado para migracion/hardening/portfolio; tareas TODO restantes quedan como evolucion futura no bloqueante.
+- Indexacion externa: cerrada como `verde tecnico / ambar externo aceptado`; Bing indexa la home y Google mantiene las 11 URLs como descubiertas sin bloqueo tecnico accionable.
+
 ## Plataforma y migración
 | ID | Prioridad | Estado | Tarea | Criterio de aceptación |
 |---|---|---|---|---|
@@ -29,7 +34,7 @@
 | SEO-006 | P1 | DONE | Añadir `hreflang` ES/EN cuando esté publicado el bilingüe | Cobertura internacional sin canibalización |
 | SEO-007 | P0 | DONE | Decisión de negocio sobre expiración de `elmst.net` | Riesgo SEO aceptado: dominio no se renueva y proyecto queda como pieza de portfolio |
 | SEO-008 | P1 | DONE | Activar gobernanza inicial de indexación en Google Search Console y Bing Webmaster Tools | Propiedades activas y sitemap productivo enviado a ambas plataformas |
-| SEO-009 | P1 | DOING | Revisar cobertura inicial post-alta de herramientas webmaster | Sitemaps sin errores y URLs críticas inspeccionadas tras el primer procesamiento |
+| SEO-009 | P1 | DONE | Revisar cobertura inicial post-alta de herramientas webmaster | Cierre 6 abril 2026: Google/Bing aceptan sitemap sin errores; Bing indexa la home; Google mantiene URLs descubiertas sin indexar como latencia externa aceptada |
 
 ## Accesibilidad
 | ID | Prioridad | Estado | Tarea | Criterio de aceptación |
